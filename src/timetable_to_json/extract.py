@@ -63,12 +63,13 @@ def extract(path: Path, model: str, max_tokens: int, client: anthropic.Anthropic
     content = build_user_content(path)
 
     started = time.monotonic()
-    response = client.messages.create(
+    with client.messages.stream(
         model=model,
         max_tokens=max_tokens,
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": content}],
-    )
+    ) as stream:
+        response = stream.get_final_message()
     elapsed_ms = int((time.monotonic() - started) * 1000)
 
     request_id = getattr(response, "_request_id", None) or getattr(response, "id", None)
