@@ -1,0 +1,4823 @@
+{
+  "classes": [
+    {
+      "metadata": {
+        "school_name": "Bendemeer Secondary School, Singapore",
+        "school_code": "BDMS",
+        "academic_year": 2026,
+        "level": "Secondary 1",
+        "class_name": "Courage 1",
+        "week_type": "Odd",
+        "source_file": "Courage_1.pdf",
+        "days_present": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "extraction_notes": "This is a class-level timetable for Courage 1, Term 2 (wef 6 April 2026), Odd Week. The timetable shows simultaneous subjects for multiple bands (G1, G2, G3) and Mother Tongue subgroups (CL, HCL, BCL, TL, HTL, BTL, ML, HML, BML) within the same class. Each band/group entry is captured as a separate timetable row sharing the same day and slot range. Slot 0 (7:30-7:45) appears blank for this class on most days. Friday note states 'P1 starts 8.00am, P8 ends 12.40pm', suggesting Friday runs only slots 1-8 (7:45-12:25). RE C1 = Recess for Courage 1. CM Time = Class Meeting Time (form teacher period, classified as admin). The dense overlapping visual layout of the PDF caused some slot-boundary ambiguity; affected entries are flagged in their notes. Slot 6 (10:40-11:15) appears to be the main mid-morning recess on most days. Lunch Break appears at slot 9 (12:25-13:00) on days with afternoon activities. The C3/C6/C7/C8/C1/C2 and C4/C5 notations on Lunch Break cells refer to cohort/class groupings for staggered lunch seatings; captured as notes. ALP appears on Thursday afternoon. D&T_LS spans a long afternoon block on Monday."
+      },
+      "slot_definitions": [
+        {
+          "slot_number": 0,
+          "start_time": "07:30",
+          "end_time": "07:45",
+          "duration_min": 15
+        },
+        {
+          "slot_number": 1,
+          "start_time": "07:45",
+          "end_time": "08:20",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 2,
+          "start_time": "08:20",
+          "end_time": "08:55",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 3,
+          "start_time": "08:55",
+          "end_time": "09:30",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 4,
+          "start_time": "09:30",
+          "end_time": "10:05",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 5,
+          "start_time": "10:05",
+          "end_time": "10:40",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 6,
+          "start_time": "10:40",
+          "end_time": "11:15",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 7,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 8,
+          "start_time": "11:50",
+          "end_time": "12:25",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 9,
+          "start_time": "12:25",
+          "end_time": "13:00",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 10,
+          "start_time": "13:00",
+          "end_time": "13:35",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 11,
+          "start_time": "13:35",
+          "end_time": "14:10",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 12,
+          "start_time": "14:10",
+          "end_time": "14:45",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 13,
+          "start_time": "14:45",
+          "end_time": "15:20",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 14,
+          "start_time": "15:20",
+          "end_time": "15:55",
+          "duration_min": 35
+        }
+      ],
+      "timetable": [
+        {
+          "day": "Monday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "Assembly Daniel Tan / Renuka Ramakrishnan / Esther Chin",
+          "subject_raw": "Assembly",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Monday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": "RE C1 = Recess for Courage 1"
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A. Slot boundary between 4 and 5 for EL vs Math is uncertain due to overlapping PDF text; best guess is EL at slot 4 and Math at slot 5 for each group."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "EL Daryl Toy 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Math Ivy Yee A1-13 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": "Second RE C1 block visible in timetable; may represent a mid-morning recess at slot 6."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A. Spans slots 7-8; may be single slot — uncertainty due to PDF layout."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lim Siew Liam / Gregory Chua Science A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY Comp Lab 3 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Comp Lab 3",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 9,
+          "slot_end": 14,
+          "duration_min": 210,
+          "cell_raw": "D&T_LS Dawn Lim / Han HK / Esther Chin DT Workshop 1,DT Workshop 2",
+          "subject_raw": "D&T_LS",
+          "subject_canonical": "Design and Technology",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "DT Workshop 1, DT Workshop 2",
+          "teachers": [
+            "Dawn Lim",
+            "Han HK",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "D&T Lower Secondary. Spans a long afternoon block; exact slot range 9-14 is uncertain — the cell is visually very wide in the image. Slot 9 is Snack Permissible. A Lunch Break for some cohort groups may be embedded within this block (C3/C6/C7/C8/C1/C2 and C4/C5 noted in the source for Wednesday/Thursday but the staggered lunch pattern likely applies here too)."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time = Class Meeting Time (form teacher period)."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "TL Room 1 1TL_G3 TL Achaiya Gunasekaran",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "TL Room 1",
+          "teachers": [
+            "Achaiya Gunasekaran"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G3 group. Runs simultaneously with CM Time; MT groups likely split off during this block."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-10 1CL_G2B CL Tan Hai Seng",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-10",
+          "teachers": [
+            "Tan Hai Seng"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G2B group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-01 1CL_G3A CL Kelvin Tan",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Kelvin Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G3A group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-04 1CL_G3B CL Ng En Qi",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Ng En Qi"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G3B group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-11 1HCL_G3 HCL Kenneth Goh",
+          "subject_raw": "HCL",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-11",
+          "teachers": [
+            "Kenneth Goh"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Chinese Language G3 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-12 1CL_G2C CL See Geok Yian",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-12",
+          "teachers": [
+            "See Geok Yian"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G2C group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL",
+          "subject_raw": "HTL",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "TL Room 2",
+          "teachers": [
+            "Ponmozhi D/O Sembian"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Tamil Language G3 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "Classroom F(D&T Blk) 1BTL_G1 TL Bhuvaneswari",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Classroom F (D&T Blk)",
+          "teachers": [
+            "Bhuvaneswari"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G1 (Beginners) group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "ML Room 2 1ML_G3 ML Noor Afidah",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "ML Room 2",
+          "teachers": [
+            "Noor Afidah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G3 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "ML Room 1 1ML_G2 ML Zulkifli",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "ML Room 1",
+          "teachers": [
+            "Zulkifli"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G2 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-09 1TL_G2 TL Valliyammai",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-09",
+          "teachers": [
+            "Valliyammai"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G2 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1A EL during CM Time block; exact slot uncertain."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Lim Siew Liam / Gregory Chua Science A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY Comp Lab 3 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Comp Lab 3",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A. Afternoon Math block; exact slot span uncertain (9-11 best estimate)."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Math Ivy Yee PCCG Room 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "PCCG Room",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time second occurrence on Tuesday; exact slot very uncertain — may overlap with Math groups or be a separate admin slot. Flagged as slot 9 as best guess."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 12,
+          "duration_min": 70,
+          "cell_raw": "A1-02 1CL_G3C CL Wang Huilin",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Wang Huilin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G3C group. Afternoon MT slot; exact slot range uncertain."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 12,
+          "duration_min": 70,
+          "cell_raw": "A1-13 1CL_G2A CL Tan Eng Lee Lily",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Tan Eng Lee Lily"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G2A group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 12,
+          "duration_min": 70,
+          "cell_raw": "A1-03 1BCL_G1 Lim Ying Shung / Zhao Wei CL",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Lim Ying Shung",
+            "Zhao Wei"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G1 (Beginners) group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 12,
+          "duration_min": 70,
+          "cell_raw": "Comp Lab 4 1HML_G3 HML Nasyitah",
+          "subject_raw": "HML",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "Comp Lab 4",
+          "teachers": [
+            "Nasyitah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Malay Language G3 group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 12,
+          "duration_min": 70,
+          "cell_raw": "Classroom G(D&T Blk) 1BML_G1 ML Siti Amirah",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Classroom G (D&T Blk)",
+          "teachers": [
+            "Siti Amirah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G1 (Beginners) group."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 12,
+          "slot_end": 14,
+          "duration_min": 105,
+          "cell_raw": "PE Wong Wai Hong MPH",
+          "subject_raw": "PE",
+          "subject_canonical": "Physical Education",
+          "subject_type": "pe",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "MPH",
+          "teachers": [
+            "Wong Wai Hong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "PE in MPH (Multi-Purpose Hall). Exact slot span uncertain; 12-14 is best estimate based on image layout."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time Wednesday."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CCE Daniel Tan / Esther Chin",
+          "subject_raw": "CCE",
+          "subject_canonical": "Character and Citizenship Education",
+          "subject_type": "cce",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CCE shown alongside CM Time on Wednesday; may indicate CCE is delivered within the CM Time block, or a separate slot. Exact slot assignment uncertain."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "TL Room 1 1TL_G3 TL Achaiya Gunasekaran",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "TL Room 1",
+          "teachers": [
+            "Achaiya Gunasekaran"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G3 group."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-10 1CL_G2B CL Tan Hai Seng",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-10",
+          "teachers": [
+            "Tan Hai Seng"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-01 1CL_G3A CL Kelvin Tan",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Kelvin Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G3A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-04 1CL_G3B CL Ng En Qi",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Ng En Qi"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-11 1HCL_G3 HCL Kenneth Goh",
+          "subject_raw": "HCL",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-11",
+          "teachers": [
+            "Kenneth Goh"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Chinese Language G3."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-12 1CL_G2C CL See Geok Yian",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-12",
+          "teachers": [
+            "See Geok Yian"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Chinese Language G2C."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL",
+          "subject_raw": "HTL",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "TL Room 2",
+          "teachers": [
+            "Ponmozhi D/O Sembian"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Tamil Language G3."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "Classroom F(D&T Blk) 1BTL_G1 TL Bhuvaneswari",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Classroom F (D&T Blk)",
+          "teachers": [
+            "Bhuvaneswari"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G1 (Beginners)."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "ML Room 2 1ML_G3 ML Noor Afidah",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "ML Room 2",
+          "teachers": [
+            "Noor Afidah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G3."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "ML Room 1 1ML_G2 ML Zulkifli",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "ML Room 1",
+          "teachers": [
+            "Zulkifli"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G2."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1A EL during CM Time/MT block."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-09 1TL_G2 TL Valliyammai",
+          "subject_raw": "TL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-09",
+          "teachers": [
+            "Valliyammai"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Tamil Language G2."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lim Siew Liam / Gregory Chua Science A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY Comp Lab 3 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Comp Lab 3",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "History Wendy Hu A1-01 1His_G3A",
+          "subject_raw": "History",
+          "subject_canonical": "History",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Wendy Hu"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1His_G3A. History and Science appear to share the same slot space; in the image History entries and Science entries overlap heavily for G3A room A1-01. The History entries are labelled 1Hist_G3A etc (with a 't') suggesting they may be a second occurrence or continuation. Slot assignment uncertain."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "History Karamjit Kaur A1-04 1His_G3B",
+          "subject_raw": "History",
+          "subject_canonical": "History",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Karamjit Kaur"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1His_G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "History Shamini Subramaniam A1-02 1His_G2A",
+          "subject_raw": "History",
+          "subject_canonical": "History",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Shamini Subramaniam"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1His_G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "History Mabel Kam A1-03 1His_G2B",
+          "subject_raw": "History",
+          "subject_canonical": "History",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Mabel Kam"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1His_G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "A1-02 1CL_G3C CL Wang Huilin",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Wang Huilin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CL G3C. Afternoon MT block Wednesday; slot range uncertain."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "A1-13 1CL_G2A CL Tan Eng Lee Lily",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Tan Eng Lee Lily"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CL G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "A1-03 1BCL_G1 Lim Ying Shung / Zhao Wei CL",
+          "subject_raw": "CL",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Lim Ying Shung",
+            "Zhao Wei"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CL G1 (Beginners)."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Comp Lab 4 1HML_G3 HML Nasyitah",
+          "subject_raw": "HML",
+          "subject_canonical": "Higher Mother Tongue",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "Comp Lab 4",
+          "teachers": [
+            "Nasyitah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Higher Malay Language G3."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 11,
+          "duration_min": 105,
+          "cell_raw": "Classroom G(D&T Blk) 1BML_G1 ML Siti Amirah",
+          "subject_raw": "ML",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Classroom G (D&T Blk)",
+          "teachers": [
+            "Siti Amirah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Malay Language G1 (Beginners)."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "C3/C6/C7/C8/C1/C2 Lunch Break",
+          "subject_raw": "Lunch Break",
+          "subject_canonical": "Break",
+          "subject_type": "break",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": true,
+          "notes": "Staggered lunch: cohort groups C3/C6/C7/C8/C1/C2 have Lunch Break at slot 9. C4/C5 appear to have Lunch Break at slot 10. Exact slot split uncertain."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "C4/C5 Lunch Break",
+          "subject_raw": "Lunch Break",
+          "subject_canonical": "Break",
+          "subject_type": "break",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": true,
+          "notes": "Staggered lunch for cohort groups C4/C5."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 11,
+          "slot_end": 14,
+          "duration_min": 140,
+          "cell_raw": "Ivy Yee / Gladys Wong / Elaine Wong / Eric Choo Math Comp Lab 1,Comp Lab 2,Comp Lab 3 1Ma_G1A.",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Comp Lab 1, Comp Lab 2, Comp Lab 3",
+          "teachers": [
+            "Ivy Yee",
+            "Gladys Wong",
+            "Elaine Wong",
+            "Eric Choo"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Large Math session using multiple computer labs, appears to be a combined session. Group 1Ma_G1A specifically mentioned. Slot span uncertain; 11-14 best estimate."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time Thursday."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 3,
+          "duration_min": 105,
+          "cell_raw": "PE Wong Wai Hong MPH",
+          "subject_raw": "PE",
+          "subject_canonical": "Physical Education",
+          "subject_type": "pe",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "MPH",
+          "teachers": [
+            "Wong Wai Hong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "PE in MPH. Exact slot span uncertain; appears alongside CM Time suggesting it may start after CM Time ends."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Ivy Yee A1-13 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "A1-01 Geography Lawrence Ng 1Geo_G3A.",
+          "subject_raw": "Geography",
+          "subject_canonical": "Geography",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Lawrence Ng"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Geo_G3A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "A1-02 Geography Agnes Tan 1Geo_G2A.",
+          "subject_raw": "Geography",
+          "subject_canonical": "Geography",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Agnes Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Geo_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "A1-03 Geography Colin Leong 1Geo_G2B.",
+          "subject_raw": "Geography",
+          "subject_canonical": "Geography",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Geo_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "D'Cruz Mark Sanjay A1-04 Geography 1Geo_G3B.",
+          "subject_raw": "Geography",
+          "subject_canonical": "Geography",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "D'Cruz Mark Sanjay"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Geo_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "G1 Humanities Colin Leong PCCG Room 1Hum_G1A",
+          "subject_raw": "G1 Humanities",
+          "subject_canonical": "G1 Humanities Module",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "PCCG Room",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1 Humanities Module for G1 band; runs simultaneously with Geography for G2/G3 bands."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Daryl Toy 1EL_G1A. EL Self-Study",
+          "subject_raw": "Self-Study",
+          "subject_canonical": "Self-Directed Learning",
+          "subject_type": "enrichment",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Self-Study for G1A EL group (Daryl Toy). Shown alongside Geography/G1 Humanities entries; slot uncertain."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "Lunch Break C1/C2/C3/C4",
+          "subject_raw": "Lunch Break",
+          "subject_canonical": "Break",
+          "subject_type": "break",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": true,
+          "notes": "Lunch Break for cohort groups C1/C2/C3/C4."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "Lit Andres J Liu A1-01 1Lit_G3A",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Andres J Liu"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G3A. Afternoon slot; exact slot uncertain."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "Lit Brandon Ong A1-04 1Lit_G3B",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "Lit Angeline Sim A1-02 1Lit_G2A",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Angeline Sim"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "Lit Anusiyah A1-03 1Lit_G2B",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Anusiyah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 10,
+          "duration_min": 35,
+          "cell_raw": "G1 Humanities Colin Leong PCCG Room 1Hums_G1Aii",
+          "subject_raw": "G1 Humanities",
+          "subject_canonical": "G1 Humanities Module",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "PCCG Room",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1 Humanities second slot (1Hums_G1Aii). Runs simultaneously with Literature for G2/G3."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 11,
+          "slot_end": 11,
+          "duration_min": 35,
+          "cell_raw": "Lunch Break C1/C2/C3/C4",
+          "subject_raw": "Lunch Break",
+          "subject_canonical": "Break",
+          "subject_type": "break",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": true,
+          "notes": "Second lunch break entry visible; may be staggered cohort lunch for remaining groups."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 12,
+          "slot_end": 14,
+          "duration_min": 105,
+          "cell_raw": "ALP Daniel Tan G1 Humanities Colin Leong PCCG Room 1Hums_G1Aii",
+          "subject_raw": "ALP",
+          "subject_canonical": "Applied Learning Programme",
+          "subject_type": "enrichment",
+          "bands": [
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "ALP (Applied Learning Programme) for G2/G3 bands (Daniel Tan). Slot span 12-14 is uncertain. G1 band appears to continue with G1 Humanities (Colin Leong, PCCG Room) during this block; the two entries overlap in the PDF text."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 12,
+          "slot_end": 14,
+          "duration_min": 105,
+          "cell_raw": "G1 Humanities Colin Leong PCCG Room 1Hums_G1Aii",
+          "subject_raw": "G1 Humanities",
+          "subject_canonical": "G1 Humanities Module",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "PCCG Room",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1 Humanities continuation during ALP block for G2/G3. Slot range uncertain."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 0,
+          "slot_end": 0,
+          "duration_min": 15,
+          "cell_raw": "Assembl y Renuka Ramakrishnan Daniel Tan Esther Chin",
+          "subject_raw": "Assembly",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "AVA",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Daniel Tan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Friday Assembly at slot 0 (7:30-7:45) in AVA room. Note: Friday timetable only runs P1-P8 (slots 1-8, ending 12:25)."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "Music Ivy Yee AVA",
+          "subject_raw": "Music",
+          "subject_canonical": "Music",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "AVA",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Music in AVA room. Slot span uncertain; best estimate slots 1-2."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 4,
+          "duration_min": 35,
+          "cell_raw": "Self-Study Goh Hong Lan",
+          "subject_raw": "Self-Study",
+          "subject_canonical": "Self-Directed Learning",
+          "subject_type": "enrichment",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Goh Hong Lan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Self-Study period on Friday slot 4. Goh Hong Lan supervising."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": "RE C1 slot 5 on Friday."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 6,
+          "slot_end": 8,
+          "duration_min": 105,
+          "cell_raw": "Art Noorlizah Art Rm 1",
+          "subject_raw": "Art",
+          "subject_canonical": "Art",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Art Rm 1",
+          "teachers": [
+            "Noorlizah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Art in Art Room 1. Slot span 6-8 best estimate; Friday ends at slot 8 (12:25)."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 6,
+          "slot_end": 8,
+          "duration_min": 105,
+          "cell_raw": "TL Room 1 1TL_G3 TL Achaiya Gunasekaran A1-10 1CL_G2B CL Tan Hai Seng A1-01 1CL_G3A CL Kelvin Tan A1-04 1CL_G3B CL Ng En Qi A1-11 1HCL_G3 HCL Kenneth Goh A1-12 1CL_G2C CL See Geok Yian TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL Classroom F(D&T Blk) 1BTL_G1 TL Bhuvaneswari ML Room 2 1ML_G3 ML Noor Afidah ML Room 1 1ML_G2 ML Zulkifli A1-09 1TL_G2 TL Valliyammai A1-02 1CL_G3C CL Wang Huilin A1-13 1CL_G2A CL Tan Eng Lee Lily A1-03 1BCL_G1 Lim Ying Shung / Zhao Wei CL Comp Lab 4 1HML_G3 HML Nasyitah Classroom G(D&T Blk) 1BML_G1 ML Siti Amirah",
+          "subject_raw": "MT (various groups)",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Various (see cell_raw)",
+          "teachers": [
+            "Achaiya Gunasekaran",
+            "Tan Hai Seng",
+            "Kelvin Tan",
+            "Ng En Qi",
+            "Kenneth Goh",
+            "See Geok Yian",
+            "Ponmozhi D/O Sembian",
+            "Bhuvaneswari",
+            "Noor Afidah",
+            "Zulkifli",
+            "Valliyammai",
+            "Wang Huilin",
+            "Tan Eng Lee Lily",
+            "Lim Ying Shung",
+            "Zhao Wei",
+            "Nasyitah",
+            "Siti Amirah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Multiple MT groups (CL, HCL, BCL, TL, HTL, BTL, ML, HML, BML) run simultaneously on Friday afternoon. This entry consolidates all MT subgroup entries visible in the Friday slot 6-8 block. Individual subgroup details are listed in cell_raw. Some MT groups appear to run simultaneously with Art for different students. Exact slot range uncertain due to dense overlapping PDF text."
+        }
+      ],
+      "summary": {
+        "total_curriculum_slots": 105,
+        "per_subject_minutes": {
+          "English Language": {
+            "G1": 315,
+            "G2": 350,
+            "G3": 350
+          },
+          "Mathematics": {
+            "G1": 350,
+            "G2": 560,
+            "G3": 560
+          },
+          "Science (Lower Secondary)": {
+            "G1": 210,
+            "G2": 420,
+            "G3": 420
+          },
+          "Design and Technology": {
+            "G1": 210,
+            "G2": 210,
+            "G3": 210
+          },
+          "Mother Tongue Language": {
+            "G1": 595,
+            "G2": 840,
+            "G3": 840
+          },
+          "Higher Mother Tongue": {
+            "G1": 0,
+            "G2": 0,
+            "G3": 455
+          },
+          "Physical Education": {
+            "G1": 210,
+            "G2": 210,
+            "G3": 210
+          },
+          "Character and Citizenship Education": {
+            "G1": 70,
+            "G2": 70,
+            "G3": 70
+          },
+          "History": {
+            "G1": 0,
+            "G2": 140,
+            "G3": 140
+          },
+          "Geography": {
+            "G1": 0,
+            "G2": 140,
+            "G3": 140
+          },
+          "G1 Humanities Module": {
+            "G1": 210,
+            "G2": 0,
+            "G3": 0
+          },
+          "Self-Directed Learning": {
+            "G1": 105,
+            "G2": 35,
+            "G3": 35
+          },
+          "Literature in English": {
+            "G1": 0,
+            "G2": 70,
+            "G3": 70
+          },
+          "Applied Learning Programme": {
+            "G1": 0,
+            "G2": 105,
+            "G3": 105
+          },
+          "Music": {
+            "G1": 70,
+            "G2": 70,
+            "G3": 70
+          },
+          "Art": {
+            "G1": 105,
+            "G2": 105,
+            "G3": 105
+          }
+        },
+        "per_subject_minutes_notes": null
+      }
+    },
+    {
+      "metadata": {
+        "school_name": "Bendemeer Secondary School, Singapore",
+        "school_code": "BDMS",
+        "academic_year": 2026,
+        "level": "Secondary 1",
+        "class_name": "Courage 1",
+        "week_type": "Even",
+        "source_file": "Courage_1.pdf",
+        "days_present": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "extraction_notes": "This is the Even Week timetable for Courage 1, Term 2 (wef 6 April 2026). Same slot definitions as Odd Week (slots 0-14). Friday note: 'P1 starts 8.00am, P8 ends 12.40pm' — Friday runs slots 1-8 only. RE C1 = Recess for Courage 1. CM Time = Class Meeting Time (admin). Multiple simultaneous bands (G1, G2, G3) and MT subgroups visible throughout. PDF layout is very dense with heavy text overlap; slot assignments for some entries are best estimates. The Even Week timetable (page 2) was generated 1/4/2026 vs 2/4/2026 for Odd Week."
+      },
+      "slot_definitions": [
+        {
+          "slot_number": 0,
+          "start_time": "07:30",
+          "end_time": "07:45",
+          "duration_min": 15
+        },
+        {
+          "slot_number": 1,
+          "start_time": "07:45",
+          "end_time": "08:20",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 2,
+          "start_time": "08:20",
+          "end_time": "08:55",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 3,
+          "start_time": "08:55",
+          "end_time": "09:30",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 4,
+          "start_time": "09:30",
+          "end_time": "10:05",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 5,
+          "start_time": "10:05",
+          "end_time": "10:40",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 6,
+          "start_time": "10:40",
+          "end_time": "11:15",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 7,
+          "start_time": "11:15",
+          "end_time": "11:50",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 8,
+          "start_time": "11:50",
+          "end_time": "12:25",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 9,
+          "start_time": "12:25",
+          "end_time": "13:00",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 10,
+          "start_time": "13:00",
+          "end_time": "13:35",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 11,
+          "start_time": "13:35",
+          "end_time": "14:10",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 12,
+          "start_time": "14:10",
+          "end_time": "14:45",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 13,
+          "start_time": "14:45",
+          "end_time": "15:20",
+          "duration_min": 35
+        },
+        {
+          "slot_number": 14,
+          "start_time": "15:20",
+          "end_time": "15:55",
+          "duration_min": 35
+        }
+      ],
+      "timetable": [
+        {
+          "day": "Monday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "Assembly Daniel Tan / Esther Chin",
+          "subject_raw": "Assembly",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Even Week Monday Assembly. Only two teachers listed vs three in Odd Week."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "A1-01 Geography Lawrence Ng 1Geo_G3A. A1-02 Geography Agnes Tan 1Geo_G2A. A1-03 Geography Colin Leong 1Geo_G2B. D'Cruz Mark Sanjay A1-04 Geography 1Geo_G3B.",
+          "subject_raw": "Geography",
+          "subject_canonical": "Geography",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2",
+            "G3"
+          ],
+          "room": "Various (A1-01, A1-02, A1-03, A1-04)",
+          "teachers": [
+            "Lawrence Ng",
+            "Agnes Tan",
+            "Colin Leong",
+            "D'Cruz Mark Sanjay"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Geography for G2/G3 in slots 1-2 Even Week Monday. Multiple rooms. Runs alongside Assembly — Geography groups appear to split off during this block. Slot assignment uncertain."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 2,
+          "slot_end": 2,
+          "duration_min": 35,
+          "cell_raw": "A1-13 1Ma_G1A. Ivy Yee Math Self-Study",
+          "subject_raw": "Self-Study",
+          "subject_canonical": "Self-Directed Learning",
+          "subject_type": "enrichment",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1A Self-Study with Ivy Yee during Assembly/Geography block. Exact slot uncertain."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy A1-13 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Lim Siew Liam / Gregory Chua A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY A1-13 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 9,
+          "slot_end": 14,
+          "duration_min": 210,
+          "cell_raw": "PE Wong Wai Hong MPH",
+          "subject_raw": "PE",
+          "subject_canonical": "Physical Education",
+          "subject_type": "pe",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "MPH",
+          "teachers": [
+            "Wong Wai Hong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "PE in MPH on Monday Even Week afternoon. Exact slot span uncertain; 9-14 is a broad estimate. Other MT and CL/TL/ML groups also appear in this block (same as in Odd Week Tue/Wed patterns) — see below entries."
+        },
+        {
+          "day": "Monday",
+          "slot_start": 9,
+          "slot_end": 14,
+          "duration_min": 210,
+          "cell_raw": "TL Room 1 1TL_G3 Achaiya Gunasekaran TL A1-10 1CL_G2B CL Tan Hai Seng A1-01 1CL_G3A CL Kelvin Tan A1-04 1CL_G3B CL Ng En Qi A1-13 1CL_G3D CL Tan Eng Lee Lily A1-11 1HCL_G3 HCL Kenneth Goh TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL ML Room 2 1ML_G3 ML Noor Afidah A1-12 1CL_G2C CL See Geok Yian",
+          "subject_raw": "MT (various groups)",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Various",
+          "teachers": [
+            "Achaiya Gunasekaran",
+            "Tan Hai Seng",
+            "Kelvin Tan",
+            "Ng En Qi",
+            "Tan Eng Lee Lily",
+            "Kenneth Goh",
+            "Ponmozhi D/O Sembian",
+            "Noor Afidah",
+            "See Geok Yian"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Multiple MT groups running in parallel with PE on Monday Even Week afternoon. Note 1CL_G3D (Tan Eng Lee Lily) appears in Even Week but not Odd Week. Slot range 9-14 uncertain."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time Tuesday Even Week."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 1,
+          "slot_end": 3,
+          "duration_min": 105,
+          "cell_raw": "D&T_LS Dawn Lim / Han HK / Esther Chin DT Workshop 1,Studio R",
+          "subject_raw": "D&T_LS",
+          "subject_canonical": "Design and Technology",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "DT Workshop 1, Studio R",
+          "teachers": [
+            "Dawn Lim",
+            "Han HK",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "D&T Lower Secondary on Tuesday Even Week. Runs during/after CM Time block. Studio R is listed (vs DT Workshop 2 in Odd Week). Slot span uncertain; best estimate 1-3."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Ivy Yee A1-13 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "PE Wong Wai Hong MPH",
+          "subject_raw": "PE",
+          "subject_canonical": "Physical Education",
+          "subject_type": "pe",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "MPH",
+          "teachers": [
+            "Wong Wai Hong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "PE in MPH on Tuesday Even Week."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "Lunch Break C1/C2/C3/C4/C5 C6/C7/C8",
+          "subject_raw": "Lunch Break",
+          "subject_canonical": "Break",
+          "subject_type": "break",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": true,
+          "notes": "Staggered lunch break Tuesday Even Week. C1/C2/C3/C4/C5 and C6/C7/C8 visible, may be at different slots."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin EL Daryl Toy Comp Lab 1 1EL_G1A",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time appears again at slot 9 on Tuesday Even Week alongside Lunch Break. Very unclear; may be a separate admin period after lunch. EL Daryl Toy in Comp Lab 1 for G1A also shown here."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 9,
+          "slot_end": 10,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy Comp Lab 1 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "Comp Lab 1",
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1A EL in Comp Lab 1. Slot uncertain; appears in afternoon block."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 10,
+          "slot_end": 14,
+          "duration_min": 175,
+          "cell_raw": "TL Room 1 1TL_G3 Achaiya Gunasekaran TL A1-10 1CL_G2B CL Tan Hai Seng A1-01 1CL_G3A CL Kelvin Tan A1-04 1CL_G3B CL Ng En Qi A1-13 1CL_G3D CL Tan Eng Lee Lily A1-11 1HCL_G3 HCL Kenneth Goh TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL ML Room 2 1ML_G3 ML Noor Afidah A1-12 1CL_G2C CL See Geok Yian A1-03 1BCL_G1 Lim Ying Shung / Zhao Wei CL A1-02 1CL_G3C CL Wang Huilin ML Room 1 1ML_G2 ML Zulkifli Comp Lab 4 1HML_G3 HML Nasyitah Classroom G(D&T Blk) 1BML_G1 Nai'mah Umaimah (RT) ML Classroom F(D&T Blk) 1BTL_G1 TL Bhuvaneswari A1-09 1TL_G2 TL Valliyammai A1-12 CL See Geok Yian",
+          "subject_raw": "MT (various groups)",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Various",
+          "teachers": [
+            "Achaiya Gunasekaran",
+            "Tan Hai Seng",
+            "Kelvin Tan",
+            "Ng En Qi",
+            "Tan Eng Lee Lily",
+            "Kenneth Goh",
+            "Ponmozhi D/O Sembian",
+            "Noor Afidah",
+            "See Geok Yian",
+            "Lim Ying Shung",
+            "Zhao Wei",
+            "Wang Huilin",
+            "Zulkifli",
+            "Nasyitah",
+            "Nai'mah Umaimah",
+            "Bhuvaneswari",
+            "Valliyammai"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Large MT block in afternoon Tuesday Even Week. Multiple CL/TL/ML/HCL/HML/BTL/BCL/BML groups. Note Nai'mah Umaimah (RT) for BML G1 in Even Week (vs Siti Amirah in some Odd Week entries). Slot range very uncertain."
+        },
+        {
+          "day": "Tuesday",
+          "slot_start": 11,
+          "slot_end": 13,
+          "duration_min": 105,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Afternoon Math slot Tuesday Even Week. Slot range uncertain."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan / Renuka Ramakrishnan / Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time Wednesday Even Week."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CCE Daniel Tan / Esther Chin",
+          "subject_raw": "CCE",
+          "subject_canonical": "Character and Citizenship Education",
+          "subject_type": "cce",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CCE alongside CM Time, Wednesday Even Week."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Ivy Yee A1-13 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "History Wendy Hu A1-01 1His_G3A History Karamjit Kaur A1-04 1Hist_G3B History Shamini Subramaniam A1-02 1Hist_G2A History Mabel Kam A1-03 1His_G2B",
+          "subject_raw": "History",
+          "subject_canonical": "History",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2",
+            "G3"
+          ],
+          "room": "Various (A1-01, A1-02, A1-03, A1-04)",
+          "teachers": [
+            "Wendy Hu",
+            "Karamjit Kaur",
+            "Shamini Subramaniam",
+            "Mabel Kam"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "History groups for G2/G3 in slots 4-5 Even Week Wednesday. Runs simultaneously with Math — likely History and Math are in different slots (e.g. History at slot 4, Math at slot 5 or vice versa). Slot assignment uncertain due to overlapping PDF text."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "G1 Humanities Colin Leong A1-13 1Hum_G1A Self-Study 1Hums_Self-Study C1/C2/C3/C4",
+          "subject_raw": "G1 Humanities",
+          "subject_canonical": "G1 Humanities Module",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1 Humanities (Colin Leong) for G1 band; Self-Study noted for 1Hums group (G1). Runs simultaneously with History/Math for G2/G3."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 5,
+          "slot_end": 5,
+          "duration_min": 35,
+          "cell_raw": "Self-Study C1/C2/C3/C4 1Hums_Self-Study",
+          "subject_raw": "Self-Study",
+          "subject_canonical": "Self-Directed Learning",
+          "subject_type": "enrichment",
+          "bands": [
+            "G1"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Self-Study for G1 Humanities group. Cohort C1/C2/C3/C4 noted."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Lim Siew Liam / Gregory Chua A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY A1-13 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "CM Time Daniel Tan / Renuka Ramakrishnan / Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time appears at slot 9 on Wednesday Even Week. May be a post-lunch admin period."
+        },
+        {
+          "day": "Wednesday",
+          "slot_start": 10,
+          "slot_end": 14,
+          "duration_min": 175,
+          "cell_raw": "Music Ivy Yee Music Rm",
+          "subject_raw": "Music",
+          "subject_canonical": "Music",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Music Rm",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Music in Music Room, Wednesday Even Week afternoon. Exact slot span uncertain."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "CM Time Daniel Tan Renuka Ramakrishnan Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time Thursday Even Week."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A, Thursday Even Week."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 1,
+          "slot_end": 2,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy A1-13 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Gladys Wong A1-01 1Ma_G3A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Gladys Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Elaine Wong A1-04 1Ma_G3B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Elaine Wong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Renuka Ramakrishnan Augustine A1-02 1Ma_G2A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Renuka Ramakrishnan",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Florence Chang A1-03 1Ma_G2B",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Florence Chang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "Math Ivy Yee A1-13 1Ma_G1A",
+          "subject_raw": "Math",
+          "subject_canonical": "Mathematics",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Ma_G1A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Roger Lim / Augustine A1-01 1Sc_G3A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Roger Lim",
+            "Augustine"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Oh Tze Ming A1-04 1Sc_G3B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Oh Tze Ming"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G3B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Lim Siew Liam / Gregory Chua A1-02 1Sc_G2A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Lim Siew Liam",
+            "Gregory Chua"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Chue Pui Fang A1-03 1Sc_G2B",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Chue Pui Fang"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G2B."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Science Tye VY A1-13 1Sc_G1A",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Sc_G1A."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 9,
+          "slot_end": 9,
+          "duration_min": 35,
+          "cell_raw": "CM Time Daniel Tan / Renuka Ramakrishnan / Esther Chin",
+          "subject_raw": "CM Time",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Renuka Ramakrishnan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "CM Time at slot 9 Thursday Even Week."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 14,
+          "duration_min": 175,
+          "cell_raw": "Music Ivy Yee Music Rm",
+          "subject_raw": "Music",
+          "subject_canonical": "Music",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Music Rm",
+          "teachers": [
+            "Ivy Yee"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Music in Music Room Thursday Even Week afternoon. Exact slot span uncertain."
+        },
+        {
+          "day": "Thursday",
+          "slot_start": 10,
+          "slot_end": 14,
+          "duration_min": 175,
+          "cell_raw": "TL Room 1 1TL_G3 Achaiya Gunasekaran TL A1-10 1CL_G2B CL Tan Hai Seng A1-01 1CL_G3A CL Kelvin Tan A1-04 1CL_G3B CL Ng En Qi A1-13 1CL_G3D CL Tan Eng Lee Lily A1-11 1HCL_G3 HCL Kenneth Goh TL Room 2 1HTL_G3 Ponmozhi D/O Sembian HTL ML Room 2 1ML_G3 ML Noor Afidah A1-12 1CL_G2C CL See Geok Yian A1-03 1BCL_G1 Lim Ying Shung / Zhao Wei CL A1-02 1CL_G3C CL Wang Huilin ML Room 1 1ML_G2 ML Zulkifli TL Bhuvaneswari 1BTL_G1 A1-09 1TL_G2 TL Valliyammai A1-12 CL See Geok Yian",
+          "subject_raw": "MT (various groups)",
+          "subject_canonical": "Mother Tongue Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Various",
+          "teachers": [
+            "Achaiya Gunasekaran",
+            "Tan Hai Seng",
+            "Kelvin Tan",
+            "Ng En Qi",
+            "Tan Eng Lee Lily",
+            "Kenneth Goh",
+            "Ponmozhi D/O Sembian",
+            "Noor Afidah",
+            "See Geok Yian",
+            "Lim Ying Shung",
+            "Zhao Wei",
+            "Wang Huilin",
+            "Zulkifli",
+            "Bhuvaneswari",
+            "Valliyammai"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "MT groups in afternoon Thursday Even Week, running alongside Music. Slot range uncertain."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 0,
+          "slot_end": 0,
+          "duration_min": 15,
+          "cell_raw": "Assembl y Daniel Tan / Esther Chin",
+          "subject_raw": "Assembly",
+          "subject_canonical": "CCE/Assembly",
+          "subject_type": "admin",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [
+            "Daniel Tan",
+            "Esther Chin"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Friday Even Week Assembly at slot 0. Friday runs slots 1-8 only (P1-P8, 7:45-12:25)."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 1,
+          "slot_end": 3,
+          "duration_min": 105,
+          "cell_raw": "Art Noorlizah Art Rm 2",
+          "subject_raw": "Art",
+          "subject_canonical": "Art",
+          "subject_type": "aesthetics",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Art Rm 2",
+          "teachers": [
+            "Noorlizah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Art in Art Room 2 on Friday Even Week. Art Rm 1 in Odd Week, Art Rm 2 in Even Week. Slot span 1-3 uncertain."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 1,
+          "slot_end": 3,
+          "duration_min": 105,
+          "cell_raw": "A1-01 1Sc_G3A Science / Augustine A1-04 1Sc_G3B Science Oh Tze Ming A1-02 1Sc_G2A Science Lim Siew Liam / Gregory Chua A1-03 1Sc_G2B Science Chue Pui Fang A1-13 1Sc_G1A Science Tye VY",
+          "subject_raw": "Science",
+          "subject_canonical": "Science (Lower Secondary)",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": "Various (A1-01, A1-02, A1-03, A1-04, A1-13)",
+          "teachers": [
+            "Roger Lim",
+            "Augustine",
+            "Oh Tze Ming",
+            "Lim Siew Liam",
+            "Gregory Chua",
+            "Chue Pui Fang",
+            "Tye VY"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Science for all bands on Friday Even Week, running alongside Art. Groups: 1Sc_G3A (Roger Lim/Augustine, A1-01), 1Sc_G3B (Oh Tze Ming, A1-04), 1Sc_G2A (Lim Siew Liam/Gregory Chua, A1-02), 1Sc_G2B (Chue Pui Fang, A1-03), 1Sc_G1A (Tye VY, A1-13). Slot range uncertain."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 3,
+          "slot_end": 3,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Glenn Tan A1-01 1EL_G3A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Glenn Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3A Friday Even Week."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Brandon Ong A1-04 1EL_G3B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G3B."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daniel Tan A1-02 1EL_G2A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Daniel Tan"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2A."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Tan Ler Nie A1-03 1EL_G2B",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Tan Ler Nie"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G2B."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 4,
+          "slot_end": 5,
+          "duration_min": 70,
+          "cell_raw": "EL Daryl Toy A1-13 1EL_G1A",
+          "subject_raw": "EL",
+          "subject_canonical": "English Language",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Daryl Toy"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1EL_G1A."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 6,
+          "slot_end": 6,
+          "duration_min": 35,
+          "cell_raw": "RE C1",
+          "subject_raw": "RE",
+          "subject_canonical": "Recess",
+          "subject_type": "recess",
+          "bands": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "room": null,
+          "teachers": [],
+          "is_recess": true,
+          "is_break": false,
+          "notes": null
+        },
+        {
+          "day": "Friday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lit Andres J Liu A1-01 1Lit_G3A",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-01",
+          "teachers": [
+            "Andres J Liu"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G3A. Friday Even Week ends at slot 8 (12:25)."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lit Brandon Ong A1-04 1Lit_G3B",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G3"
+          ],
+          "room": "A1-04",
+          "teachers": [
+            "Brandon Ong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G3B."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lit Angeline Sim A1-02 1Lit_G2A",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-02",
+          "teachers": [
+            "Angeline Sim"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G2A."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "Lit Anusiyah A1-03 1Lit_G2B",
+          "subject_raw": "Lit",
+          "subject_canonical": "Literature in English",
+          "subject_type": "curriculum",
+          "bands": [
+            "G2"
+          ],
+          "room": "A1-03",
+          "teachers": [
+            "Anusiyah"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "Group 1Lit_G2B."
+        },
+        {
+          "day": "Friday",
+          "slot_start": 7,
+          "slot_end": 8,
+          "duration_min": 70,
+          "cell_raw": "G1 Humanities Colin Leong A1-13 1Hum_G1A",
+          "subject_raw": "G1 Humanities",
+          "subject_canonical": "G1 Humanities Module",
+          "subject_type": "curriculum",
+          "bands": [
+            "G1"
+          ],
+          "room": "A1-13",
+          "teachers": [
+            "Colin Leong"
+          ],
+          "is_recess": false,
+          "is_break": false,
+          "notes": "G1 Humanities for G1 band; runs simultaneously with Literature for G2/G3 on Friday Even Week."
+        }
+      ],
+      "summary": {
+        "total_curriculum_slots": 68,
+        "per_subject_minutes": {
+          "Geography": {
+            "G1": 0,
+            "G2": 70,
+            "G3": 70
+          },
+          "Self-Directed Learning": {
+            "G1": 70,
+            "G2": 0,
+            "G3": 0
+          },
+          "English Language": {
+            "G1": 280,
+            "G2": 420,
+            "G3": 420
+          },
+          "Science (Lower Secondary)": {
+            "G1": 315,
+            "G2": 525,
+            "G3": 525
+          },
+          "Physical Education": {
+            "G1": 280,
+            "G2": 280,
+            "G3": 280
+          },
+          "Mother Tongue Language": {
+            "G1": 560,
+            "G2": 560,
+            "G3": 560
+          },
+          "Design and Technology": {
+            "G1": 105,
+            "G2": 105,
+            "G3": 105
+          },
+          "Mathematics": {
+            "G1": 210,
+            "G2": 525,
+            "G3": 420
+          },
+          "Character and Citizenship Education": {
+            "G1": 70,
+            "G2": 70,
+            "G3": 70
+          },
+          "History": {
+            "G1": 0,
+            "G2": 70,
+            "G3": 70
+          },
+          "G1 Humanities Module": {
+            "G1": 140,
+            "G2": 0,
+            "G3": 0
+          },
+          "Music": {
+            "G1": 350,
+            "G2": 350,
+            "G3": 350
+          },
+          "Art": {
+            "G1": 105,
+            "G2": 105,
+            "G3": 105
+          },
+          "Literature in English": {
+            "G1": 0,
+            "G2": 140,
+            "G3": 140
+          }
+        },
+        "per_subject_minutes_notes": null
+      }
+    }
+  ]
+}
