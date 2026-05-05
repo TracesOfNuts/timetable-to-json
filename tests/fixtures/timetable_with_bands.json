@@ -1,0 +1,5 @@
+[
+  {"day": "Monday", "slot_start": 1, "slot_end": 1, "duration_min": 30, "cell_raw": "EL", "subject_raw": "EL", "subject_canonical": "English Language", "subject_type": "curriculum", "bands": ["G1", "G2", "G3"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null},
+  {"day": "Monday", "slot_start": 2, "slot_end": 2, "duration_min": 30, "cell_raw": "MATH (G2,3)", "subject_raw": "MATH (G2,3)", "subject_canonical": "Mathematics", "subject_type": "curriculum", "bands": ["G2", "G3"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null},
+  {"day": "Monday", "slot_start": 2, "slot_end": 2, "duration_min": 30, "cell_raw": "G1 HUM", "subject_raw": "G1 HUM", "subject_canonical": "G1 Humanities Module", "subject_type": "curriculum", "bands": ["G1"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null}
+]

@@ -1,0 +1,6 @@
+[
+  {"day": "Monday", "slot_start": 1, "slot_end": 1, "duration_min": 30, "cell_raw": "EL", "subject_raw": "EL", "subject_canonical": "English Language", "subject_type": "curriculum", "bands": ["G1", "G2", "G3"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null},
+  {"day": "Monday", "slot_start": 2, "slot_end": 2, "duration_min": 30, "cell_raw": "Recess", "subject_raw": "Recess", "subject_canonical": "Recess", "subject_type": "recess", "bands": ["G1", "G2", "G3"], "room": null, "teachers": [], "is_recess": true, "is_break": false, "notes": null},
+  {"day": "Monday", "slot_start": 3, "slot_end": 3, "duration_min": 30, "cell_raw": "FTT", "subject_raw": "FTT", "subject_canonical": "CCE/Assembly", "subject_type": "admin", "bands": ["G1", "G2", "G3"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null},
+  {"day": "Monday", "slot_start": 4, "slot_end": 4, "duration_min": 30, "cell_raw": "Lunch", "subject_raw": "Lunch", "subject_canonical": "Break", "subject_type": "break", "bands": ["G1", "G2", "G3"], "room": null, "teachers": [], "is_recess": false, "is_break": true, "notes": null}
+]
