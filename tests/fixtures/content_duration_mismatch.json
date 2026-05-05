@@ -1,0 +1,15 @@
+{
+  "metadata": {"school_name": null, "school_code": null, "academic_year": null, "level": null, "class_name": null, "week_type": null, "source_file": null, "days_present": [], "extraction_notes": null},
+  "slot_definitions": [
+    {"slot_number": 1, "start_time": "08:00", "end_time": "08:30", "duration_min": 30},
+    {"slot_number": 2, "start_time": "08:30", "end_time": "09:00", "duration_min": 30}
+  ],
+  "timetable": [
+    {
+      "day": "Monday", "slot_start": 1, "slot_end": 2, "duration_min": 90,
+      "cell_raw": "EL", "subject_raw": "EL", "subject_canonical": "English Language",
+      "subject_type": "curriculum", "bands": ["G1"],
+      "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null
+    }
+  ]
+}

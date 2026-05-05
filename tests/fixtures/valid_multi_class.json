@@ -1,0 +1,18 @@
+{
+  "classes": [
+    {
+      "metadata": {"school_name": "Test", "school_code": null, "academic_year": null, "level": null, "class_name": "2A", "week_type": "Even", "source_file": null, "days_present": [], "extraction_notes": null},
+      "slot_definitions": [],
+      "timetable": [
+        {"day": "Monday", "slot_start": 1, "slot_end": 1, "duration_min": null, "cell_raw": "EL", "subject_raw": "EL", "subject_canonical": "English Language", "subject_type": "curriculum", "bands": ["G1"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null}
+      ]
+    },
+    {
+      "metadata": {"school_name": "Test", "school_code": null, "academic_year": null, "level": null, "class_name": "2A", "week_type": "Odd", "source_file": null, "days_present": [], "extraction_notes": null},
+      "slot_definitions": [],
+      "timetable": [
+        {"day": "Monday", "slot_start": 1, "slot_end": 1, "duration_min": null, "cell_raw": "MATH", "subject_raw": "MATH", "subject_canonical": "Mathematics", "subject_type": "curriculum", "bands": ["G1"], "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null}
+      ]
+    }
+  ]
+}

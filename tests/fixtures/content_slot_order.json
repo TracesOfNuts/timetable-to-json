@@ -1,0 +1,12 @@
+{
+  "metadata": {"school_name": null, "school_code": null, "academic_year": null, "level": null, "class_name": null, "week_type": null, "source_file": null, "days_present": [], "extraction_notes": null},
+  "slot_definitions": [],
+  "timetable": [
+    {
+      "day": "Monday", "slot_start": 3, "slot_end": 1, "duration_min": null,
+      "cell_raw": "EL", "subject_raw": "EL", "subject_canonical": "English Language",
+      "subject_type": "curriculum", "bands": ["G1", "G2", "G3"],
+      "room": null, "teachers": [], "is_recess": false, "is_break": false, "notes": null
+    }
+  ]
+}
