@@ -39,3 +39,10 @@ def test_creates_metadata_if_missing_in_class():
     parsed = {"classes": [{"slot_definitions": [], "timetable": []}]}
     inject_source_file(parsed, "x.pdf")
     assert parsed["classes"][0]["metadata"]["source_file"] == "x.pdf"
+
+
+def test_skips_non_dict_class_items():
+    parsed = {"classes": [{"metadata": {}, "slot_definitions": [], "timetable": []}, "garbage"]}
+    inject_source_file(parsed, "x.pdf")
+    assert parsed["classes"][0]["metadata"]["source_file"] == "x.pdf"
+    assert parsed["classes"][1] == "garbage"
