@@ -100,6 +100,13 @@ def _parse_json(text: str) -> dict:
         candidate = fence_match.group(1).strip()
 
     try:
-        return json.loads(candidate)
+        result = json.loads(candidate)
     except json.JSONDecodeError as exc:
         raise ExtractionError(f"Model response is not valid JSON: {exc}", raw_response=text) from exc
+
+    if not isinstance(result, dict):
+        raise ExtractionError(
+            f"Model response parsed as {type(result).__name__}, expected a JSON object",
+            raw_response=text,
+        )
+    return result

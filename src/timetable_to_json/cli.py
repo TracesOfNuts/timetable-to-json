@@ -97,7 +97,7 @@ def _attach_one_summary(class_obj: dict) -> None:
 def _emit(parsed: dict, args: argparse.Namespace) -> int:
     text = json.dumps(parsed, indent=2, ensure_ascii=False) + "\n"
     if args.stdout:
-        sys.stdout.write(text)
+        sys.stdout.buffer.write(text.encode("utf-8"))
         return 0
     out_path = args.path.with_suffix(".json")
     out_path.write_text(text, encoding="utf-8")
