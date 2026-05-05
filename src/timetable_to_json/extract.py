@@ -25,6 +25,8 @@ IMAGE_MEDIA_TYPES = {
 
 _FENCE_RE = re.compile(r"^\s*```(?:json)?\s*(.*?)\s*```\s*$", re.DOTALL)
 
+THINKING_BUDGET_TOKENS = 16000
+
 
 def _load_system_prompt() -> str:
     return files("timetable_to_json.prompts").joinpath("system.md").read_text(encoding="utf-8")
@@ -59,13 +61,16 @@ def build_user_content(path: Path) -> list[dict]:
     return [{"type": "text", "text": path.read_text(encoding="utf-8")}]
 
 
-def extract(path: Path, model: str, max_tokens: int, client: anthropic.Anthropic) -> dict:
+def extract(
+    path: Path, model: str, max_tokens: int, client: anthropic.Anthropic
+) -> tuple[dict, anthropic.types.Usage | None]:
     content = build_user_content(path)
 
     started = time.monotonic()
     with client.messages.stream(
         model=model,
         max_tokens=max_tokens,
+        thinking={"type": "enabled", "budget_tokens": THINKING_BUDGET_TOKENS},
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": content}],
     ) as stream:
@@ -83,7 +88,13 @@ def extract(path: Path, model: str, max_tokens: int, client: anthropic.Anthropic
         logger.info("model=%s request_id=%s elapsed_ms=%d", model, request_id, elapsed_ms)
 
     text = _extract_text(response)
-    return _parse_json(text)
+    if getattr(response, "stop_reason", None) == "max_tokens":
+        raise ExtractionError(
+            f"Model hit max_tokens={max_tokens} before completing the response; "
+            "raise DEFAULT_MAX_TOKENS or simplify the input.",
+            raw_response=text,
+        )
+    return _parse_json(text), usage
 
 
 def _extract_text(response: anthropic.types.Message) -> str:
