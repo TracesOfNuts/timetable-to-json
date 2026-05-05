@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "timetable-to-json"
+version = "0.1.0"
+description = "Convert school timetable PDFs/images/text to structured JSON"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.40.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+timetable-to-json = "timetable_to_json.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/timetable_to_json"]
